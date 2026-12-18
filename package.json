@@ -1,0 +1,16 @@
+{
+  "name": "decorum",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A personal network CRM that builds itself from your Gmail.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
